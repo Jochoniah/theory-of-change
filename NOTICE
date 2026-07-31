@@ -1,0 +1,38 @@
+theory-of-change
+Copyright 2026 Jochoniah Nzomo
+
+This product includes software and documentation developed for use with Claude Code.
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+this file except in compliance with the License. You may obtain a copy of the
+License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software distributed
+under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR
+CONDITIONS OF ANY KIND, either express or implied. See the License for the
+specific language governing permissions and limitations under the License.
+
+---
+
+ATTRIBUTED THIRD-PARTY MATERIAL
+
+This skill quotes brief passages from, and summarises, the following works. They
+remain the property of their respective rights holders and are used here as
+attributed quotation for reference purposes:
+
+  Vogel, I. (2012). Review of the use of 'Theory of Change' in international
+  development. Commissioned by the UK Department for International Development.
+
+  OECD Development Assistance Committee (2019). Better Criteria for Better
+  Evaluation: Revised Evaluation Criteria Definitions and Principles for Use;
+  and associated OECD evaluation criteria guidance.
+
+Definitions quoted within Vogel (2012) are attributed there to Rick Davies and
+Patricia Rogers.
+
+Donor framework descriptions summarise publicly published guidance from the UK
+Foreign, Commonwealth & Development Office, the European Commission (DG INTPA),
+The Global Fund to Fight AIDS, Tuberculosis and Malaria, Gavi, the World Bank,
+and the US Department of State. Full citations are in references/sources.md.
