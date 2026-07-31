@@ -42,6 +42,11 @@ guidance. See [`references/sources.md`](references/sources.md).
 | Results chain, logframe structure, vertical/horizontal logic tests, review protocol | [`references/logframe.md`](references/logframe.md) |
 | Indicator specification, numerator/denominator discipline, disaggregation, M&E plan structure | [`references/indicators.md`](references/indicators.md) |
 | OECD-DAC six criteria, equity and environment lenses, attribution vs contribution, evaluability | [`references/evaluation.md`](references/evaluation.md) |
+| Counterfactual designs — RCT, RDD, DiD, matching, synthetic control, IV — and their threats | [`references/impact-evaluation.md`](references/impact-evaluation.md) |
+| Outcome harvesting's six steps, plus contribution analysis, MSC, process tracing, outcome mapping | [`references/outcome-harvesting.md`](references/outcome-harvesting.md) |
+| Results-based management and the ten-step results-based M&E system model | [`references/results-based-management.md`](references/results-based-management.md) |
+| Impact bonds, PBF, outcomes funds, cash-on-delivery, DLIs — mechanics, evidence, perverse incentives | [`references/outcome-based-financing.md`](references/outcome-based-financing.md) |
+| ToC diagram conventions — layout, assumption annotation, accessibility, tool choice | [`references/diagramming.md`](references/diagramming.md) |
 | FCDO, EU/INTPA, Global Fund GC8, Gavi, UN, World Bank, national systems, US post-merger status | [`references/donor-formats.md`](references/donor-formats.md) |
 | Citations and further reading | [`references/sources.md`](references/sources.md) |
 

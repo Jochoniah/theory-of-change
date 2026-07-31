@@ -9,6 +9,51 @@ Versioning is [semantic](https://semver.org/), applied to the skill's guidance r
 - **Minor** — new reference material, templates, or donor coverage
 - **Patch** — corrections, donor verification refreshes, citation fixes
 
+## [1.1.0] — 2026-07-31
+
+Evaluation depth, results-based management, outcome-based financing, and diagramming.
+
+### Added
+
+- `references/impact-evaluation.md` — counterfactual designs in depth. The identification problem and
+  why before/after and participants/non-participants both fail; a table mapping the **assignment rule**
+  to the available design; randomised assignment and its variants (cluster, phase-in, encouragement,
+  stepped-wedge) with the ITT/TOT distinction; regression discontinuity; difference-in-differences
+  including parallel-trends testing and the staggered-adoption bias problem; matching and its untestable
+  assumption; synthetic control; instrumental variables; a table of threats applying to all designs;
+  pre-analysis and transparency practice; and when an impact evaluation is the wrong choice.
+- `references/outcome-harvesting.md` — the six steps of outcome harvesting, the change agent / social
+  actor / harvest user / harvester vocabulary, the three conditions for use, the outcome description
+  structure (outcome / significance / contribution), and the method's own documented limitations. Plus a
+  comparison table covering Most Significant Change, contribution analysis, process tracing, and outcome
+  mapping, with guidance on choosing between them.
+- `references/results-based-management.md` — the ten-step results-based M&E system model, with the
+  framing that building one is first and foremost a political activity with technical dimensions. Guidance
+  on applying it at programme rather than system scale, and a diagnostic table mapping symptoms of a
+  failing M&E system to the step where the root cause sits.
+- `references/outcome-based-financing.md` — the family of mechanisms (PBF, results-based aid, SIBs, DIBs,
+  outcomes funds, advance market commitments, disbursement-linked indicators); the impact bond mechanism
+  and its five partner roles; what the evidence actually supports and what it does not; documented risks;
+  a table of perverse incentives (cherry-picking, parking, denominator management, gaming, displacement,
+  falsification) with design responses; and M&E design implications where the indicator definition is the
+  contract.
+- `references/diagramming.md` — ToC diagram conventions: format choice across Mermaid, Excalidraw, SVG and
+  published artifacts; direction and level bands; the accountability-boundary annotation; swimlanes for
+  plural pathways; encoding assumption confidence in line style; colour and accessibility rules including
+  greyscale testing; complexity limits; visual failure modes; and a worked pattern.
+
+### Changed
+
+- `SKILL.md` — trigger description extended to cover impact evaluation, specific counterfactual designs,
+  outcome harvesting, contribution analysis, results-based management, and outcome-based financing.
+  "Choosing what to build" table extended with five new rows. Evaluation section now directs the design
+  choice off the assignment rule and names two recurring errors: reading an underpowered null as "no
+  effect", and impact-evaluating an intervention before confirming it was delivered. Diagram section
+  rewritten to point at the new conventions file.
+- `references/sources.md` — new section covering the impact evaluation, outcome harvesting, RBM, and
+  outcome-based financing sources, marking which were consulted directly.
+- `LICENSE` — copyright owner filled in the Apache appendix.
+
 ## [1.0.0] — 2026-07-31
 
 First release.

@@ -1,6 +1,6 @@
 ---
 name: theory-of-change
-description: Build and critique theories of change, logframes, results frameworks, M&E plans, indicator reference sheets, and evaluation designs. Use when the user mentions theory of change, ToC, logframe, logical framework, results framework, results chain, logic model, M&E plan, MEAL, MERL, indicator definition, means of verification, baseline/endline, evaluation questions, evaluability, OECD-DAC criteria, attribution vs contribution, or donor reporting frameworks (USAID, FCDO, Global Fund, Gavi, EU, UN). Also use when reviewing a proposal's results section or converting a narrative programme description into a structured framework.
+description: Build and critique theories of change, logframes, results frameworks, M&E plans, indicator reference sheets, evaluation and impact evaluation designs. Use when the user mentions theory of change, ToC, logframe, logical framework, results framework, results chain, logic model, M&E plan, MEAL, MERL, results-based management, indicator definition, means of verification, baseline/endline, evaluation questions, evaluability, OECD-DAC criteria, attribution vs contribution, impact evaluation, counterfactual, randomised trial or RCT design, difference-in-differences, regression discontinuity, propensity score matching, outcome harvesting, contribution analysis, most significant change, results-based or outcome-based financing, social or development impact bonds, payment by results, or donor reporting frameworks (USAID, FCDO, Global Fund, Gavi, EU, UN, World Bank). Also use when reviewing a proposal's results section, converting a narrative programme description into a structured framework, or drawing a theory of change diagram.
 ---
 
 # Theory of Change, Logframes, and M&E Design
@@ -38,6 +38,11 @@ these documents useless later.
 | Outcome hierarchy without the matrix | Results framework | `references/logframe.md` |
 | What we measure, how, how often, by whom | M&E plan + indicator reference sheets | `references/indicators.md` |
 | Judging merit or worth of an intervention | Evaluation design + questions | `references/evaluation.md` |
+| How much of the change was ours | Impact evaluation / counterfactual design | `references/impact-evaluation.md` |
+| What changed, where the pathway was unpredictable | Outcome harvesting or contribution analysis | `references/outcome-harvesting.md` |
+| An organisation- or portfolio-wide M&E system | Results-based M&E system (ten-step model) | `references/results-based-management.md` |
+| Paying for verified results | Outcome-based financing design + verification | `references/outcome-based-financing.md` |
+| A diagram of the theory | Mermaid, Excalidraw, SVG, or artifact | `references/diagramming.md` |
 | Donor-specific format compliance | Mapped template | `references/donor-formats.md` |
 
 Read the relevant reference file before producing the artefact. Do not reconstruct these
@@ -173,21 +178,43 @@ system-level change with no counterfactual available, a difference-in-difference
 wrong answer; contribution analysis or process tracing is the right one. Do not default to
 attribution designs when attribution is not the question.
 
+**Read the design off the assignment rule, not off preference.** What determined who received the
+intervention dictates which counterfactual method is available — the full mapping is in
+`references/impact-evaluation.md`. If the honest answer is "it went where staff judged it was most
+needed", no counterfactual design exists and no statistical adjustment creates one; move to
+`references/outcome-harvesting.md`.
+
+Two errors worth naming because they recur:
+
+- Treating **"no statistically significant effect"** as "no effect". Always report the confidence
+  interval and the minimum detectable effect; an underpowered null rules out very little.
+- Commissioning an impact evaluation before knowing whether the intervention was **delivered**. Pair
+  it with process evaluation, or a null result cannot distinguish a wrong theory from an
+  undelivered one.
+
+For sample size and power calculation, defer to the `epi-research-methods` skill if available.
+
 ## Rendering diagrams
 
-For a ToC diagram, prefer Mermaid inside the deliverable — it survives version control and renders
-in most viewers:
+Vogel requires diagram *and* narrative — the diagram cannot carry the assumptions, so it is never
+sufficient alone. Full conventions, including the accountability-boundary annotation, swimlanes for
+plural pathways, encoding evidence strength in line style, and accessibility rules, are in
+`references/diagramming.md`.
+
+Default to Mermaid inside the deliverable — it survives version control and renders in most viewers:
 
 ```
 flowchart BT
     A[Activity] --> O1[Output]
-    O1 -->|"A1: uptake follows access"| OC1[Outcome]
-    OC1 --> I[Impact]
+    O1 -->|A1| OC1[Outcome]
+    OC1 -.->|"A2 untested"| I[Impact]
 ```
 
-Annotate arrows with assumption IDs that key back to the narrative's assumption table. If a
-whiteboard-style visual or a shareable web page is wanted, an Excalidraw canvas or a published
-artifact both work; ask which before building one.
+Annotate arrows with assumption IDs keyed to the narrative's assumption table, and vary line style by
+evidence strength — dashed for weak, dotted for untested. Do not draw uniformly confident arrows over
+a thin evidence base. For a workshop artefact an Excalidraw canvas is better than a polished diagram,
+because a sketch invites challenge and a clean render suppresses it; for a shareable page use a
+published artifact. Ask which is wanted before building one.
 
 ## Quality bar before returning work
 

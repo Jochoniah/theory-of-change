@@ -38,6 +38,68 @@ http://mandenews.blogspot.co.uk/2012/04/criteria-for-assessing-evaluablity-of.ht
 **Rogers, P.** Quoted in Vogel (2012) on programmes being "packed with beliefs, assumptions and
 hypotheses about how change happens."
 
+## Impact evaluation, outcome harvesting, RBM, and outcome-based financing
+
+**Gertler, P., Martinez, S., Premand, P., Rawlings, L., and Vermeersch, C. (2016).** *Impact
+Evaluation in Practice*, 2nd edition. World Bank. CC BY 3.0 IGO. Chapters on randomised assignment,
+instrumental variables, regression discontinuity, difference-in-differences, and matching.
+https://openknowledge.worldbank.org/entities/publication/impact-evaluation-in-practice
+
+Source for the design taxonomy in `references/impact-evaluation.md`. Guidance in that file on
+staggered-adoption estimators, clustered inference with few treated clusters, and sensitivity analysis
+reflects later methodological literature not consulted directly — verify before finalising an analysis
+plan.
+
+**INTRAC (2017).** *Outcome Harvesting*, M&E Universe series, by Nigel Simister and Alison Napier.
+https://www.intrac.org/app/uploads/2017/01/Outcome-harvesting.pdf
+
+Read in full. Source for the six steps, the change agent / social actor / harvest user / harvester
+vocabulary, the three conditions for use, the outcome description structure, and the stated
+limitations — including detection bias, the difficulty of writing descriptions in a second language,
+poor fit for verifying planned objectives, data intensity, and the risk of extractive participation.
+
+**Wilson-Grau, R. and Britt, H. (2013).** *Outcome Harvesting*. Ford Foundation. The primary source,
+cited within the INTRAC paper; source of the definition of an outcome and the worked description
+examples.
+
+**Wilson-Grau, R. (2015).** *Outcome Harvesting*, BetterEvaluation.
+**Wilson-Grau, R. (2018).** *Outcome Harvesting: Principles, Steps, and Evaluation Applications.*
+
+**Kusek, J.Z. and Rist, R.C. (2004).** *Ten Steps to a Results-Based Monitoring and Evaluation System:
+A Handbook for Development Practitioners.* World Bank.
+https://documents1.worldbank.org/curated/en/638011468766181874/pdf/296720PAPER0100steps.pdf
+
+Consulted directly for Step 1 and the three parts of the readiness assessment, and for the framing
+that building such a system is "first and foremost a political activity with technical dimensions."
+The ten steps as summarised in `references/results-based-management.md` follow GSDRC's summary of the
+handbook: https://gsdrc.org/document-library/ten-steps-to-a-results-based-monitoring-and-evaluation-system/
+
+**Government Outcomes Lab (GO Lab), Blavatnik School of Government, University of Oxford.** *Impact
+bonds* guide. https://golab.bsg.ox.ac.uk/the-basics/social-impact-bonds/
+
+Consulted directly. Source for the impact bond mechanism, the five partner roles, the SIB/DIB
+distinction by who the outcome payer is, the three tightly-defined contract elements, and the
+documented limitations — including that conclusive evidence impact bonds are inherently better than
+grants or fee-for-service is currently lacking, and that the funding method's benefits are hard to
+disentangle from the service's. Also: outcomes funds
+(https://golab.bsg.ox.ac.uk/the-basics/outcomesfunds/) and the INDIGO database
+(https://golab.bsg.ox.ac.uk/knowledge-bank/indigo/).
+
+**World Bank.** *Taking Stock: World Bank Experience with Results-Based Financing (RBF) for Health.*
+https://documents.worldbank.org/curated/en/704751468339570414/
+
+**World Bank Independent Evaluation Group.** On incentive payments and universal health coverage —
+source for the finding that PBF gains did not necessarily result from the financial incentives
+themselves. https://ieg.worldbankgroup.org/blog/how-incentive-payments-support-universal-health-coverage-theory-and-practice
+
+**Globalization and Health (2023).** Comparative effectiveness of financing models in development
+assistance for health and the role of results-based funding approaches: a scoping review.
+https://link.springer.com/article/10.1186/s12992-023-00942-9
+
+Not consulted directly, listed for follow-up: Brookings (Gustafsson-Wright et al.) global impact bonds
+landscape reviews — check for the current edition before citing deal counts or volumes, which date
+quickly. Center for Global Development on Cash on Delivery Aid.
+
 ## Donor frameworks — verified July 2026
 
 **FCDO.** *Programme Operating Framework*, last updated October 2025.
